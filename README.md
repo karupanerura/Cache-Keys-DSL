@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/Cache-Keys-DSL.svg?branch=master)](https://travis-ci.org/karupanerura/Cache-Keys-DSL) [![Coverage Status](http://codecov.io/github/karupanerura/Cache-Keys-DSL/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/Cache-Keys-DSL?branch=master)
+[![Actions Status](https://github.com/karupanerura/Cache-Keys-DSL/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Cache-Keys-DSL/actions) [![Coverage Status](http://codecov.io/github/karupanerura/Cache-Keys-DSL/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/Cache-Keys-DSL?branch=master)
 # NAME
 
 Cache::Keys::DSL - Declare cache key generator by DSL
